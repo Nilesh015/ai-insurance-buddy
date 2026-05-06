@@ -1,2 +1,2 @@
 # ai-insurance-buddy
-A RAG powered AI assistant that analyzes insurance docs and provides answers to user queries.
+A RAG powered AI assistant that analyzes insurance documents and provides answers to user queries.
